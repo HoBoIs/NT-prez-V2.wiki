@@ -32,8 +32,8 @@ A bevezetők/zenék/énekek listááját megkapja majd
 - Margók
 - Invertálás (színes képek nem)
 
-#Szerver (a telefonos ablakhoz)
+# Szerver (a telefonos ablakhoz)
 
-#Háttérlogika
+# Háttérlogika
 
-#TODO lista befejezése
+# TODO lista befejezése
