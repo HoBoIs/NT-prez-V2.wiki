@@ -7,7 +7,8 @@
 - daleditor
 - Input a ... minden sarkába városaihoz
 - A zenerendhez aktuális tól-ig határok állítása (mit tegyen előre a telefonon)
--frissítésgomb
+- frissítésgomb
+- visszajelzés az aktuális állapotról (Vetített szöveg, előző dia, következő dia)
 
 ## Telefonos felület
 
