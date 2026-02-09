@@ -22,7 +22,7 @@ FRONTEND only
 - keresés a fülekben                       
 KÉSZ
 - Kétféle keresés (cím/tartalom)
-- bevezetőnél zene indítása és köszönjük vetítése gomb 
+- bevezetőnél zene indítása és köszönjük vetítése gomb   
 FRONTEND only
 - template a köszönjükhöz (a záróra)
 - kapcsolat ellenőrzése periodikusan
