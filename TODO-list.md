@@ -9,6 +9,7 @@
 - A zenerendhez aktuális tól-ig határok állítása (mit tegyen előre a telefonon)
 - frissítésgomb
 - visszajelzés az aktuális állapotról (Vetített szöveg, előző dia, következő dia)
+- "Telefonfelület" fül
 
 ## Telefonos felület
 
@@ -50,4 +51,6 @@ KÉSZ
 # Háttérlogika
 80%
 
-# TODO lista befejezése
+#egyéb
+- Normális név
+- Ikon
