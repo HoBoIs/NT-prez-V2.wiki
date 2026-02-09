@@ -15,14 +15,25 @@
 van valami python modul ahol könnyű veblapot definiálni azt kell majd használni
 A bevezetők/zenék/énekek listááját megkapja majd
 
-- Bevezetők / zenék / énekek fő fülek
-- beállításoknál margó és invertálás
-- keresés a fülekben
-- bevezetőnél zene indítása és köszönjük vetítése gomb
+- Bevezetők / zenék / énekek fő fülek      
+KÉSZ
+- beállításoknál margó és invertálás       
+FRONTEND only
+- keresés a fülekben                       
+KÉSZ
+- Kétféle keresés (cím/tartalom)
+- bevezetőnél zene indítása és köszönjük vetítése gomb 
+FRONTEND only
 - template a köszönjükhöz (a záróra)
 - kapcsolat ellenőrzése periodikusan
-- Zenevezérlő
-- Dia lapozás
+- Zenevezérlő                              
+FRONTEND only
+- Dia lapozás                              
+KÉSZ
+- Üres dia                                 
+FRONTEND only
+- Következő dal                            
+FRONTEND only
 
 ## Főablak
 
@@ -34,7 +45,9 @@ A bevezetők/zenék/énekek listááját megkapja majd
 - Invertálás (színes képek nem)
 
 # Szerver (a telefonos ablakhoz)
+KÉSZ
 
 # Háttérlogika
+80%
 
 # TODO lista befejezése
