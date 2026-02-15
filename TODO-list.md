@@ -33,12 +33,19 @@ A bevezetők/zenék/énekek listááját megkapja majd
 (Ezen jelenleg Boti dolgozik)
 - Ének
 > > Sima dia ****KÉSZ****
+
 > > HTML support
+
 > > dalközi diák
+
 - Bevezető
+
 > > címdia
+
 > > zene
+
 > > köszönjük
+
 > > Kép
 
 - Autómatikus nagyítás ****Csak Énekeknél****
