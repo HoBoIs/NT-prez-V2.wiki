@@ -16,40 +16,41 @@
 van valami python modul ahol könnyű veblapot definiálni azt kell majd használni
 A bevezetők/zenék/énekek listááját megkapja majd
 
-- Bevezetők / zenék / énekek fő fülek      
-KÉSZ
-- beállításoknál margó és invertálás       
-FRONTEND only
-- keresés a fülekben                       
-KÉSZ
+- Bevezetők / zenék / énekek fő fülek      ****KÉSZ****
+- beállításoknál margó és invertálás       ****KÉSZ****
+- keresés a fülekben                       ****KÉSZ****
 - Kétféle keresés (cím/tartalom)
-- bevezetőnél zene indítása és köszönjük vetítése gomb   
-FRONTEND only
+- bevezetőnél zene indítása és köszönjük vetítése gomb   ****FRONTEND only****
 - template a köszönjükhöz (a záróra)
 - kapcsolat ellenőrzése periodikusan
-- Zenevezérlő                              
-FRONTEND only
-- Dia lapozás                              
-KÉSZ
-- Üres dia                                 
-FRONTEND only
-- Következő dal                            
-FRONTEND only
+- Zenevezérlő                              ****FRONTEND only****
+- Dia lapozás     ****KÉSZ****
+- Üres dia        ****FRONTEND only****
+- Következő dal   ****FRONTEND only****
 
 ## Főablak
 
 (Ezen jelenleg Boti dolgozik)
-- Autómatikus nagyítás
+- Ének
+> > Sima dia ****KÉSZ****
+> > HTML support
+> > dalközi diák
+- Bevezető
+> > címdia
+> > zene
+> > köszönjük
+> > Kép
+
+- Autómatikus nagyítás ****Csak Énekeknél****
 - Max betűméret a bevezetőhöz
-- Kép kijelzése
-- Margók
-- Invertálás (színes képek nem)
+- Margók ****KÉSZ****
+- Invertálás (színes képek nem) ****Csak Énekeknél****
 
 # Szerver (a telefonos ablakhoz)
-KÉSZ
+****KÉSZ****
 
 # Háttérlogika
-80%
+90%
 
 #egyéb
 - Normális név
